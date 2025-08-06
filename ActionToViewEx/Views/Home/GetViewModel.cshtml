@@ -1,0 +1,44 @@
+﻿@model ActionToViewEx.Models.EmpProdCustVM
+<html xmlns="http://www.w3.org/1999/xhtml">
+    <head>
+        <title> View Model </title>
+        </head>
+    <body>
+
+        <h2> Product Info </h2>
+        <table border="1">
+            <tr>
+                <td> Product Name</td>
+                <td>@Model.ProductName</td>
+            </tr>
+            <tr>
+                <td>Price</td>
+                <td>@Model.Price</td>
+            </tr>
+        </table>
+
+    <h2> Customer Info </h2>
+    <table border="1">
+        <tr>
+            <td> Customer Name</td>
+            <td>@Model.CustomerName</td>
+        </tr>
+        <tr>
+            <td>Mobile No</td>
+            <td>@Model.MobileNo</td>
+        </tr>
+
+        <tr>
+            <td>Credit Limit</td>
+            <td>@Model.CreditLimit</td>
+        </tr>
+    </table>
+
+    <h2> Emp Info </h2>
+    <ul>
+        <li> Emp Name:@Model.EmpName</li>
+        <li> Dept Name:@Model.DeptName</li>
+        <li> Salary :@Model.Salary </li>
+    </ul>
+</body>
+</html>
